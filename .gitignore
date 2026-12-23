@@ -34,3 +34,4 @@ coverage/
 # Misc
 .codegpt
 .qodo
+config.bat
